@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.5.20] - 2026-11-30
+
+### Breaking
+
+- Minimum and verified Foundry version is now 14.371.
+- Skill macros created by another player no longer work. Drag the skill to your hotbar again to make a new one.
+
 ## [0.5.19] - 2026-11-08
 
 ### Fixed

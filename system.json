@@ -5,8 +5,8 @@
     "url": null,
     "version": null,
     "compatibility": {
-        "minimum": "14",
-        "verified": "14"
+        "minimum": "14.371",
+        "verified": "14.371"
     },
     "manifestPlusVersion": "1.2.0",
     "templateVersion": 1,

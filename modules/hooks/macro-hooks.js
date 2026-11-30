@@ -19,7 +19,8 @@ async function createItemMacro(data, slot) {
             : `${item.specname} [lit]`;
     }
 
-    let macro = game.macros.contents.find(a => a.name === fullName);
+    // Foundry 14.371: script macros authored by untrusted players can't be run by others without GM approval.
+    let macro = game.macros.contents.find(a => a.name === fullName && a.isAuthor);
 
     if (!macro) {
         const folderName = game.i18n.localize("HM.sys.folders.skillmacro");
