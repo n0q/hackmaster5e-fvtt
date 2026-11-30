@@ -25,7 +25,7 @@ jobs:
       # Create a zip file with all files required by the module to add to the release
       - run: |
           npm ci
-          gulp sass
+          npx gulp sass
           tools/convert_leveldb.sh -s
           npx rollup -c
           npm prune --production
